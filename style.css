@@ -1,0 +1,156 @@
+/* ---- общий стиль ---- */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;800&display=swap');
+
+html, body, [class*="css"] {
+    font-family: 'Inter', system-ui, sans-serif;
+    color: #1F1B2E;
+}
+
+/* ---- шапка ---- */
+.app-header {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 28px 32px;
+    border-radius: 24px;
+    background: linear-gradient(135deg, #7C3AED 0%, #EC4899 100%);
+    color: white;
+    box-shadow: 0 18px 40px -18px rgba(124, 58, 237, .6);
+    margin-bottom: 24px;
+}
+.app-header h1 {
+    font-family: 'Manrope', sans-serif;
+    font-size: 28px;
+    font-weight: 800;
+    margin: 0;
+    letter-spacing: -0.5px;
+}
+.app-header p {
+    margin: 4px 0 0;
+    opacity: .9;
+    font-size: 15px;
+}
+.app-logo {
+    width: 56px; height: 56px;
+    border-radius: 18px;
+    background: rgba(255,255,255,.18);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 28px;
+}
+
+/* ---- карточки ---- */
+.card {
+    background: #fff;
+    border-radius: 20px;
+    padding: 22px 24px;
+    box-shadow: 0 10px 30px -18px rgba(31, 27, 46, .35);
+    border: 1px solid #EFEAF8;
+    margin-bottom: 20px;
+}
+.card h3 {
+    font-family: 'Manrope', sans-serif;
+    font-size: 17px;
+    font-weight: 700;
+    margin: 0 0 4px;
+    color: #2A2141;
+}
+.card .sub {
+    font-size: 13px;
+    color: #8B84A8;
+    margin-bottom: 16px;
+}
+
+/* ---- шаги ---- */
+.steps {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 22px;
+    flex-wrap: wrap;
+}
+.step {
+    flex: 1;
+    min-width: 160px;
+    background: #fff;
+    border: 1px solid #EFEAF8;
+    border-radius: 14px;
+    padding: 12px 16px;
+    display: flex; align-items: center; gap: 10px;
+    box-shadow: 0 6px 18px -14px rgba(31, 27, 46, .3);
+}
+.step .num {
+    width: 26px; height: 26px;
+    border-radius: 9px;
+    background: #F3EEFF;
+    color: #7C3AED;
+    font-weight: 700; font-size: 13px;
+    display: flex; align-items: center; justify-content: center;
+}
+.step.active {
+    border-color: #7C3AED;
+    background: linear-gradient(180deg, #F8F3FF 0%, #FFFFFF 100%);
+}
+.step.done .num {
+    background: #7C3AED; color: #fff;
+}
+
+/* ---- превью выкройки ---- */
+.pattern-frame {
+    background:
+        radial-gradient(circle at 10px 10px, #F0EDF9 1px, transparent 0) 0 0/20px 20px,
+        #fff;
+    border: 1px solid #EFEAF8;
+    border-radius: 18px;
+    padding: 18px;
+    box-shadow: inset 0 0 0 6px #FBFAFE;
+    display: flex; align-items: center; justify-content: center;
+}
+.pattern-frame img { max-width: 100%; }
+
+/* ---- скачивания ---- */
+div.stDownloadButton > button {
+    border-radius: 12px !important;
+    border: 1px solid #E5DBFF !important;
+    background: #FBFAFE !important;
+    color: #5B21B6 !important;
+    font-weight: 600 !important;
+    transition: all .15s ease;
+}
+div.stDownloadButton > button:hover {
+    background: #F3EEFF !important;
+    border-color: #7C3AED !important;
+}
+
+/* ---- основная кнопка ---- */
+div.stButton > button[kind="primary"] {
+    background: linear-gradient(135deg, #7C3AED, #EC4899) !important;
+    border: none !important;
+    border-radius: 14px !important;
+    font-weight: 700 !important;
+    padding: 12px 18px !important;
+    box-shadow: 0 14px 30px -16px rgba(236, 72, 153, .8);
+}
+
+/* ---- мерки ---- */
+.metrics {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 10px;
+}
+.metric {
+    background: #FAF8FF;
+    border: 1px solid #EFEAF8;
+    border-radius: 14px;
+    padding: 12px 14px;
+}
+.metric .k { font-size: 12px; color: #8B84A8; margin-bottom: 4px; }
+.metric .v { font-size: 16px; font-weight: 700; color: #2A2141; }
+
+/* ---- предупреждение ---- */
+.note {
+    background: #FFF7E6;
+    border: 1px solid #FCE7B2;
+    border-radius: 14px;
+    padding: 12px 16px;
+    font-size: 13px;
+    color: #8A5A00;
+}

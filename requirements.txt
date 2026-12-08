@@ -1,0 +1,12 @@
+streamlit==1.36.0
+Pillow==10.4.0
+numpy==1.26.4
+opencv-python-headless==4.10.0.84
+mediapipe==0.10.21
+reportlab==4.2.2
+svglib==1.5.1
+
+# --- опционально: zero-shot классификатор одежды ---
+# если не установить — приложение работает на эвристике + ручном выборе
+transformers==4.44.2
+torch==2.4.1
